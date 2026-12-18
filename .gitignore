@@ -1,0 +1,23 @@
+# Claude context files: kept local, not pushed
+CLAUDE.md
+CLAUDE.local.md
+.claude/
+
+# Secrets
+.env
+*.pem
+.databrickscfg
+
+# Python / Jupyter
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Large data files: keep sample data out of git unless tiny
+*.parquet
+data/raw/
